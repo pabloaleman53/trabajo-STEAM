@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fffdf8;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #9b2c2c;
+    color: #fff;
+    padding: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-family: 'Georgia', serif;
+}
+
+nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: url("imagenes/portada.jpg") center/cover;
+    color: white;
+    text-align: center;
+    padding: 6rem 1rem;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.boton {
+    background-color: #f4d35e;
+    color: #333;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #ee964b;
+}
+
+.menu, .nosotros, .contacto {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.menu h2, .nosotros h2, .contacto h2 {
+    color: #7c0000;
+    margin-bottom: 1.5rem;
+}
+
+.platos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.plato {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 280px;
+    padding-bottom: 1rem;
+    overflow: hidden;
+}
+
+.plato img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.plato h3 {
+    margin: 0.8rem 0 0.3rem 0;
+    color: #9b2c2c;
+}
+
+footer {
+    background-color: #9b2c2c;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
